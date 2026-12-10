@@ -1,0 +1,10 @@
+# Compiled object files and executables
+*.o
+*.exe
+
+# Shared libraries (Allegro 5.2 DLLs)
+*.dll
+
+# Dev-C++ generated files
+*.layout
+Makefile.win
